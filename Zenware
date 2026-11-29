@@ -1957,7 +1957,7 @@ end
 env.ZenwareUnload = unload
 
 TH.keySystem = function()
-    local KEY = "archware1x900"
+    local KEY = "zenware900x"
     local SoundService = game:GetService("SoundService")
     local ContentProvider = game:GetService("ContentProvider")
     -- success chime: put your own "rbxassetid://<id>" here. nil = try the built-in client sounds below (unverified on your build).
